@@ -1,23 +1,23 @@
 1---APOGEE STATS
 Apogee
      Status ------------------: ON TARGET
-     Geometric apogee [m, ft] : 3416.4, 11209
+     Geometric apogee [m, ft] : 3462.9, 11361
      Target [m, ft] 
-          Center -------------: 3421.4, 11225
-          Range --------------: 120.8, 396
-          Lower bound --------: 3361.0, 11027
-          Upper bound --------: 3481.8, 11423
-     Apogee error [m, ft, %] -: -5.0, -16, -4%
-     Indicated apogee [m, ft] : 3238.0, 10623
-     Uncertainty [m, ft] -----: 134.6, 442
+          Center -------------: 3421.7, 11226
+          Range --------------: 119.7, 393
+          Lower bound --------: 3361.9, 11030
+          Upper bound --------: 3481.6, 11423
+     Apogee error [m, ft, %] -: 41.2, 135, 34%
+     Indicated apogee [m, ft] : 3283.1, 10771
+     Uncertainty [m, ft] -----: 135.1, 443
      Control authority [m, ft]: 390.0, 1280
 
 2---PERFORMANCE
 Motion
-     Maximum speed [m/s] -----: 322.1
-     Rod exit speed [m/s] ----: 39.4
-     Max. accel. [m/s^2, g] --: 246.3, 25.1
-     Flight time [s] ---------: 211
+     Maximum speed [m/s] -----: 327.8
+     Rod exit speed [m/s] ----: 39.9
+     Max. accel. [m/s^2, g] --: 250.8, 25.6
+     Flight time [s] ---------: 214
 Recovery
      Drogue descent rate [m/s]: 23.12
      Drogue time [s] ---------: 124
@@ -26,14 +26,14 @@ Recovery
      Ground hit speed [m/s] --: 6.13
      Max. snatch force [N] ---: 2980
 Stability
-     Rod exit [%, cal] -------: 12.75%, 2.36
-     Burnout [%, cal] --------: 20.05%, 3.71
+     Rod exit [%, cal] -------: 12.98%, 2.40
+     Burnout [%, cal] --------: 20.48%, 3.79
 Flutter
      Flutter speed [m/s] -----: 589.4
      Flutter margin ----------: 1.76
 Other
-     Max q [kPa] -------------: 54.35
-     Speed at max q [m/s] ----: 47.1
+     Max q [kPa] -------------: 56.26
+     Speed at max q [m/s] ----: 47.6
      time at max q [s] -------: 0.29
 
 3---DESIGN
@@ -42,16 +42,16 @@ Dimensions
      Diameter [in] -----------: 6.20
      Reference area [m^2] ----: 0.0195
 Rocket Mass [kg]
-     Fully loaded ------------: 29.76
-     No motor ----------------: 21.30
-     Burnout -----------------: 25.63
-     Empty -------------------: 12.19
+     Fully loaded ------------: 29.26
+     No motor ----------------: 20.80
+     Burnout -----------------: 25.13
+     Empty -------------------: 13.19
      Target ------------------: 27.72
-     Error -------------------: 2.04
+     Error -------------------: 1.54
 System Masses [kg]
      Airbrakes ---------------: 1.108
      Avionics ----------------: 3.000
-     Payload -----------------: 5.000
+     Payload -----------------: 3.500
 Recovery
      Main
           Diameter [in] ------: 96

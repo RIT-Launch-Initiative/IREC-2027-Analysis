@@ -122,14 +122,14 @@ maxG = maxAccel/9.81;
 
 
 %% Plot outputs :) :)
-% plotRange = timerange(eventfilter("LAUNCH"), eventfilter("DROGUE"));
-% plot_openrocket(simData(plotRange, :), "Altitude", "Total velocity", end_ev = "DROGUE", labels = ["LAUNCHROD", "BURNOUT", "APOGEE"]);
-% plotAltitudeError(simData)
-% plotErrorVAltitude(simData)
-% plotStabPercent(simData)
-% plotStabCombined(simData)
-% plotCPlocation(simData)
-% plotAltVelAccel(simData)
+plotRange = timerange(eventfilter("LAUNCH"), eventfilter("DROGUE"));
+plot_openrocket(simData(plotRange, :), "Altitude", "Total velocity", end_ev = "DROGUE", labels = ["LAUNCHROD", "BURNOUT", "APOGEE"]);
+plotAltitudeError(simData)
+plotErrorVAltitude(simData)
+plotStabPercent(simData)
+plotStabCombined(simData)
+plotCPlocation(simData)
+plotAltVelAccel(simData)
 
 %% Update Report
 reportData1.status = strTarget;
